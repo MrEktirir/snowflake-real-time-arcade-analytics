@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Snowflake local credentials / RSA keys
+profile.json
+rsa_key.p8
+rsa_key.pub
